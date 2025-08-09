@@ -1,6 +1,6 @@
 # Meu Perfil 
 
-## sou kaique 
+## sou Kaique 
 - Brasileiro
 - Estudante do curso de "programação com java e c#"
 - Natural de Paulinia 
